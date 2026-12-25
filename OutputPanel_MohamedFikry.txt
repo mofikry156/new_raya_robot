@@ -1,0 +1,200 @@
+12/25/2026 23:46:00 => [Trace] Execution started for project: my_robot
+12/25/2026 23:46:00 => [Information] my_robot execution started
+{
+  "message": "my_robot execution started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "23:46:00",
+  "fileName": "Main",
+  "initiatedBy": "Studio",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:00 => [Information] The primary screen resolution is: 1920 x 1080
+{
+  "message": "The primary screen resolution is: 1920 x 1080",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "23:46:00",
+  "fileName": "Main",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:00 => [Trace] Initializing settings...
+{
+  "message": "Initializing settings...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "23:46:00",
+  "fileName": "InitAllSettings",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:00 => [Trace] Killing processes...
+{
+  "message": "Killing processes...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "23:46:00",
+  "fileName": "KillAllProcesses",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:00 => [Trace] Opening applications...
+{
+  "message": "Opening applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "23:46:00",
+  "fileName": "InitAllApplications",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:00 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "23:46:00",
+  "fileName": "GetTransactionData",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:01 => [Error] Copy File: The file 'C:\Users\moham\Downloads\Starter-(ZIP)---the-Data-folder-with-LeaveRequests-xlsx\new_robot\my_robot\Data\Output\LeaveResults.xlsx' already exists.
+in Framework\GetTransactionData.xaml
+    at CopyFile "Copy File"
+    at Sequence "Then"
+    at If "If"
+    at Sequence "Get Transaction Data"
+    at GetTransactionData "GetTransactionData"
+
+--- .NET stack trace ---
+System.IO.IOException
+   at System.IO.FileSystem.CopyFile(String sourceFullPath, String destFullPath, Boolean overwrite)
+   at UiPath.Core.Activities.CopyFile.Execute(CodeActivityContext context)
+   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)
+   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)
+{
+  "message": "Copy File: The file 'C:\\Users\\moham\\Downloads\\Starter-(ZIP)---the-Data-folder-with-LeaveRequests-xlsx\\new_robot\\my_robot\\Data\\Output\\LeaveResults.xlsx' already exists.\r\nin Framework\\GetTransactionData.xaml\r\n    at CopyFile \"Copy File\"\r\n    at Sequence \"Then\"\r\n    at If \"If\"\r\n    at Sequence \"Get Transaction Data\"\r\n    at GetTransactionData \"GetTransactionData\"\r\n\r\n--- .NET stack trace ---\r\nSystem.IO.IOException\r\n   at System.IO.FileSystem.CopyFile(String sourceFullPath, String destFullPath, Boolean overwrite)\r\n   at UiPath.Core.Activities.CopyFile.Execute(CodeActivityContext context)\r\n   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)",
+  "level": "Error",
+  "logType": "Default",
+  "timeStamp": "23:46:01",
+  "fileName": "GetTransactionData",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:01 => [Verbose] Error getting transaction data for Transaction Number: 1. The file 'C:\Users\moham\Downloads\Starter-(ZIP)---the-Data-folder-with-LeaveRequests-xlsx\new_robot\my_robot\Data\Output\LeaveResults.xlsx' already exists. at Source: Copy File
+{
+  "message": "Error getting transaction data for Transaction Number: 1. The file 'C:\\Users\\moham\\Downloads\\Starter-(ZIP)---the-Data-folder-with-LeaveRequests-xlsx\\new_robot\\my_robot\\Data\\Output\\LeaveResults.xlsx' already exists. at Source: Copy File",
+  "level": "Fatal",
+  "logType": "User",
+  "timeStamp": "23:46:01",
+  "fileName": "Main",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:01 => [Information] Process finished due to no more transaction data
+{
+  "message": "Process finished due to no more transaction data",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "23:46:01",
+  "fileName": "Main",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:02 => [Trace] Closing applications...
+{
+  "message": "Closing applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "23:46:02",
+  "fileName": "CloseAllApplications",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}
+12/25/2026 23:46:06 => [Information] my_robot execution ended in: 00:00:05
+{
+  "message": "my_robot execution ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "23:46:06",
+  "fileName": "Main",
+  "totalExecutionTimeInSeconds": 5,
+  "totalExecutionTime": "00:00:05",
+  "jobId": "4bb8111f-eadd-4215-8230-b38155917401",
+  "robotName": "mohamedfikry24@gmail.com-attended",
+  "machineId": 6035915,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "c4f6e10b-f60c-4cc1-bb43-1d5032d96acd",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8070590,
+  "logF_BusinessProcessName": "LeaveRequests",
+  "businessOperationId": "890331326e6b4bb5aa634865eaac272b-730b6c5c7fa44b3ea4da52590f0ac35f"
+}

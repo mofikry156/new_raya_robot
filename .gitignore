@@ -1,0 +1,13 @@
+# UiPath local cache and temporary files
+.local/
+.tmh/
+
+# Error screenshots (may show your screen)
+Exceptions_Screenshots/
+
+# Temporary Excel lock files
+~$*
+
+# Windows system files
+Thumbs.db
+desktop.ini
